@@ -1,0 +1,362 @@
+[
+  {
+    "image": "https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/imo-icon.png",
+    "title": "Chat Messenger",
+    "companyName": "Connect Corp",
+    "id": 1,
+    "description": "Fast and secure messaging app for daily communication.",
+    "size": 45,
+    "reviews": 12450,
+    "ratingAvg": 4.3,
+    "downloads": 5000000,
+    "ratings": [
+      { "name": "1 star", "count": 520 },
+      { "name": "2 star", "count": 630 },
+      { "name": "3 star", "count": 2100 },
+      { "name": "4 star", "count": 4200 },
+      { "name": "5 star", "count": 5000 }
+    ]
+  },
+  {
+    "image": "https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/imo-icon.png",
+    "title": "Video Call Pro",
+    "companyName": "VisionSoft",
+    "id": 2,
+    "description": "HD video calling with low data usage.",
+    "size": 60,
+    "reviews": 9800,
+    "ratingAvg": 4.5,
+    "downloads": 8000000,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 450 },
+      { "name": "3 star", "count": 1800 },
+      { "name": "4 star", "count": 3500 },
+      { "name": "5 star", "count": 3750 }
+    ]
+  },
+  {
+    "image": "https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/imo-icon.png",
+    "title": "Secure Wallet",
+    "companyName": "PayWave",
+    "id": 3,
+    "description": "Digital wallet for fast and safe transactions.",
+    "size": 38,
+    "reviews": 15000,
+    "ratingAvg": 4.6,
+    "downloads": 12000000,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 500 },
+      { "name": "3 star", "count": 2200 },
+      { "name": "4 star", "count": 5200 },
+      { "name": "5 star", "count": 6700 }
+    ]
+  },
+  {
+    "image": "https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/imo-icon.png",
+    "title": "Fitness Tracker",
+    "companyName": "Healthify",
+    "id": 4,
+    "description": "Track workouts, steps, and calories easily.",
+    "size": 55,
+    "reviews": 7600,
+    "ratingAvg": 4.2,
+    "downloads": 4000000,
+    "ratings": [
+      { "name": "1 star", "count": 600 },
+      { "name": "2 star", "count": 700 },
+      { "name": "3 star", "count": 1900 },
+      { "name": "4 star", "count": 2400 },
+      { "name": "5 star", "count": 2000 }
+    ]
+  },
+  {
+    "image": "https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/imo-icon.png",
+    "title": "Music Player X",
+    "companyName": "SoundLab",
+    "id": 5,
+    "description": "Offline and online music streaming player.",
+    "size": 42,
+    "reviews": 13400,
+    "ratingAvg": 4.7,
+    "downloads": 15000000,
+    "ratings": [
+      { "name": "1 star", "count": 250 },
+      { "name": "2 star", "count": 400 },
+      { "name": "3 star", "count": 1800 },
+      { "name": "4 star", "count": 4800 },
+      { "name": "5 star", "count": 6150 }
+    ]
+  },
+  {
+    "image": "https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/imo-icon.png",
+    "title": "Photo Editor Plus",
+    "companyName": "PixMaster",
+    "id": 6,
+    "description": "Advanced photo editing tools and filters.",
+    "size": 70,
+    "reviews": 11000,
+    "ratingAvg": 4.4,
+    "downloads": 9000000,
+    "ratings": [
+      { "name": "1 star", "count": 350 },
+      { "name": "2 star", "count": 500 },
+      { "name": "3 star", "count": 2100 },
+      { "name": "4 star", "count": 4200 },
+      { "name": "5 star", "count": 3850 }
+    ]
+  },
+  {
+    "image": "https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/imo-icon.png",
+    "title": "Daily Planner",
+    "companyName": "TaskFlow",
+    "id": 7,
+    "description": "Organize tasks and manage your time efficiently.",
+    "size": 25,
+    "reviews": 5200,
+    "ratingAvg": 4.1,
+    "downloads": 3000000,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 600 },
+      { "name": "3 star", "count": 1400 },
+      { "name": "4 star", "count": 1700 },
+      { "name": "5 star", "count": 1100 }
+    ]
+  },
+  {
+    "image": "https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/imo-icon.png",
+    "title": "Language Learn",
+    "companyName": "EduSpark",
+    "id": 8,
+    "description": "Learn new languages with interactive lessons.",
+    "size": 65,
+    "reviews": 8900,
+    "ratingAvg": 4.6,
+    "downloads": 10000000,
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 350 },
+      { "name": "3 star", "count": 1700 },
+      { "name": "4 star", "count": 3600 },
+      { "name": "5 star", "count": 3050 }
+    ]
+  },
+  {
+    "image": "https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/imo-icon.png",
+    "title": "Weather Now",
+    "companyName": "SkyTech",
+    "id": 9,
+    "description": "Real-time weather updates and forecasts.",
+    "size": 30,
+    "reviews": 6400,
+    "ratingAvg": 4.0,
+    "downloads": 7000000,
+    "ratings": [
+      { "name": "1 star", "count": 700 },
+      { "name": "2 star", "count": 800 },
+      { "name": "3 star", "count": 1600 },
+      { "name": "4 star", "count": 2000 },
+      { "name": "5 star", "count": 1300 }
+    ]
+  },
+  {
+    "image": "https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/imo-icon.png",
+    "title": "News Reader",
+    "companyName": "InfoHub",
+    "id": 10,
+    "description": "Latest news from trusted global sources.",
+    "size": 28,
+    "reviews": 7200,
+    "ratingAvg": 4.2,
+    "downloads": 6500000,
+    "ratings": [
+      { "name": "1 star", "count": 450 },
+      { "name": "2 star", "count": 650 },
+      { "name": "3 star", "count": 1700 },
+      { "name": "4 star", "count": 2300 },
+      { "name": "5 star", "count": 2100 }
+    ]
+  },
+  {
+    "image": "https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/imo-icon.png",
+    "title": "Notes Keeper",
+    "companyName": "WriteEasy",
+    "id": 11,
+    "description": "Simple and fast note-taking application.",
+    "size": 20,
+    "reviews": 4800,
+    "ratingAvg": 4.3,
+    "downloads": 3500000,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 500 },
+      { "name": "3 star", "count": 1200 },
+      { "name": "4 star", "count": 1500 },
+      { "name": "5 star", "count": 1300 }
+    ]
+  },
+  {
+    "image": "https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/imo-icon.png",
+    "title": "File Manager",
+    "companyName": "DataCore",
+    "id": 12,
+    "description": "Manage and organize files efficiently.",
+    "size": 35,
+    "reviews": 8600,
+    "ratingAvg": 4.4,
+    "downloads": 9000000,
+    "ratings": [
+      { "name": "1 star", "count": 320 },
+      { "name": "2 star", "count": 480 },
+      { "name": "3 star", "count": 1900 },
+      { "name": "4 star", "count": 3000 },
+      { "name": "5 star", "count": 2900 }
+    ]
+  },
+  {
+    "image": "https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/imo-icon.png",
+    "title": "QR Scanner",
+    "companyName": "ScanIt",
+    "id": 13,
+    "description": "Fast QR and barcode scanning tool.",
+    "size": 18,
+    "reviews": 3900,
+    "ratingAvg": 4.1,
+    "downloads": 4200000,
+    "ratings": [
+      { "name": "1 star", "count": 350 },
+      { "name": "2 star", "count": 420 },
+      { "name": "3 star", "count": 1100 },
+      { "name": "4 star", "count": 1200 },
+      { "name": "5 star", "count": 830 }
+    ]
+  },
+  {
+    "image": "https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/imo-icon.png",
+    "title": "PDF Reader",
+    "companyName": "DocView",
+    "id": 14,
+    "description": "Read and manage PDF documents easily.",
+    "size": 50,
+    "reviews": 9100,
+    "ratingAvg": 4.5,
+    "downloads": 11000000,
+    "ratings": [
+      { "name": "1 star", "count": 280 },
+      { "name": "2 star", "count": 420 },
+      { "name": "3 star", "count": 1600 },
+      { "name": "4 star", "count": 3600 },
+      { "name": "5 star", "count": 3200 }
+    ]
+  },
+  {
+    "image": "https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/imo-icon.png",
+    "title": "Expense Tracker",
+    "companyName": "MoneyWise",
+    "id": 15,
+    "description": "Track daily expenses and manage budget.",
+    "size": 33,
+    "reviews": 6700,
+    "ratingAvg": 4.3,
+    "downloads": 5000000,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 550 },
+      { "name": "3 star", "count": 1500 },
+      { "name": "4 star", "count": 2200 },
+      { "name": "5 star", "count": 2050 }
+    ]
+  },
+  {
+    "image": "https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/imo-icon.png",
+    "title": "VPN Secure",
+    "companyName": "SafeNet",
+    "id": 16,
+    "description": "Protect privacy with secure VPN service.",
+    "size": 48,
+    "reviews": 10500,
+    "ratingAvg": 4.6,
+    "downloads": 14000000,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 450 },
+      { "name": "3 star", "count": 1700 },
+      { "name": "4 star", "count": 4200 },
+      { "name": "5 star", "count": 3850 }
+    ]
+  },
+  {
+    "image": "https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/imo-icon.png",
+    "title": "Translator App",
+    "companyName": "LinguaTech",
+    "id": 17,
+    "description": "Instant text and voice translation.",
+    "size": 58,
+    "reviews": 8300,
+    "ratingAvg": 4.4,
+    "downloads": 9500000,
+    "ratings": [
+      { "name": "1 star", "count": 260 },
+      { "name": "2 star", "count": 380 },
+      { "name": "3 star", "count": 1500 },
+      { "name": "4 star", "count": 3100 },
+      { "name": "5 star", "count": 3060 }
+    ]
+  },
+  {
+    "image": "https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/imo-icon.png",
+    "title": "Camera Plus",
+    "companyName": "ShotPro",
+    "id": 18,
+    "description": "High-quality camera with pro features.",
+    "size": 75,
+    "reviews": 11800,
+    "ratingAvg": 4.7,
+    "downloads": 16000000,
+    "ratings": [
+      { "name": "1 star", "count": 220 },
+      { "name": "2 star", "count": 350 },
+      { "name": "3 star", "count": 1600 },
+      { "name": "4 star", "count": 4600 },
+      { "name": "5 star", "count": 5030 }
+    ]
+  },
+  {
+    "image": "https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/imo-icon.png",
+    "title": "Calendar Sync",
+    "companyName": "TimeSync",
+    "id": 19,
+    "description": "Sync events and reminders across devices.",
+    "size": 22,
+    "reviews": 4100,
+    "ratingAvg": 4.0,
+    "downloads": 2800000,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 600 },
+      { "name": "3 star", "count": 1000 },
+      { "name": "4 star", "count": 1200 },
+      { "name": "5 star", "count": 800 }
+    ]
+  },
+  {
+    "image": "https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/imo-icon.png",
+    "title": "Cloud Storage",
+    "companyName": "StoreMax",
+    "id": 20,
+    "description": "Secure cloud storage with easy access.",
+    "size": 85,
+    "reviews": 14200,
+    "ratingAvg": 4.6,
+    "downloads": 20000000,
+    "ratings": [
+      { "name": "1 star", "count": 350 },
+      { "name": "2 star", "count": 500 },
+      { "name": "3 star", "count": 2100 },
+      { "name": "4 star", "count": 5200 },
+      { "name": "5 star", "count": 6050 }
+    ]
+  }
+]
